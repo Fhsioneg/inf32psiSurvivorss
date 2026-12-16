@@ -1,0 +1,36 @@
+[gd_resource type="TileSet" format=3 uid="uid://4qd77omj1sw5"]
+
+[ext_resource type="Texture2D" uid="uid://wthsr7i8np26" path="res://resources/texture_placeholders/TestTile_gras.jpg" id="1_qpt3e"]
+[ext_resource type="Texture2D" uid="uid://d3pe2r7d1nu2g" path="res://resources/texture_placeholders/TestTile.jpg" id="2_0k6em"]
+[ext_resource type="Texture2D" uid="uid://qtft47aj8xex" path="res://resources/texture_placeholders/TestTile_walls.jpg" id="3_wj5kf"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w20ko"]
+texture = ExtResource("1_qpt3e")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j0sv7"]
+texture = ExtResource("2_0k6em")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_buy1m"]
+texture = ExtResource("3_wj5kf")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[resource]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_w20ko")
+sources/1 = SubResource("TileSetAtlasSource_j0sv7")
+sources/2 = SubResource("TileSetAtlasSource_buy1m")

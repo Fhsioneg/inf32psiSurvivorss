@@ -10,7 +10,9 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_t40nw"]
 
 [node name="Player" type="CharacterBody2D" unique_id=267190479 groups=["player"]]
+scale = Vector2(0.105, 0.105)
 collision_layer = 2
+collision_mask = 7
 script = ExtResource("1_pq8s5")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=76278488]
@@ -18,8 +20,9 @@ position = Vector2(1, 0)
 texture = ExtResource("2_gin2a")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=910313021]
-scale = Vector2(6.695, 6.695)
+scale = Vector2(6.36, 6.36)
 shape = SubResource("CircleShape2D_fgyn1")
+debug_color = Color(0.6981183, 0.3290744, 0.9203034, 0.41960785)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=579094367]
 limit_enabled = false
@@ -31,15 +34,16 @@ collision_layer = 16
 collision_mask = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox (Area2D)" unique_id=1525529195]
-scale = Vector2(1.01, 1.01)
 shape = SubResource("CircleShape2D_4njan")
+debug_color = Color(0.85696554, 0.13703513, 0.8229305, 0.41960785)
 
 [node name="PickupArea( Area2D)" type="Area2D" parent="." unique_id=1807888299]
 scale = Vector2(15.625, 15.625)
 collision_layer = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PickupArea( Area2D)" unique_id=893612460]
-scale = Vector2(1.1, 1.1)
+scale = Vector2(0.415, 0.415)
 shape = SubResource("CircleShape2D_t40nw")
+debug_color = Color(1, 1, 1, 0.41960785)
 
 [node name="Weapons" type="Node2D" parent="." unique_id=193353115]

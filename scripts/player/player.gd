@@ -13,6 +13,7 @@ var current_health: float
 var xp: int = 0
 var level: int = 1
 var xp_to_next_level: int = 10
+var _is_dead = false
 
 var invincible_time: float = 0.0
 const INVINCIBILITY_DURATION := 0.5
@@ -35,13 +36,31 @@ func _physics_process(_delta: float) -> void:
 	move_and_slide()
 
 func take_damage(amount: float) -> void:
-	if invincible_time > 0.0:
+	if _is_dead or invincible_time > 0.0:
 		return
+
 	invincible_time = INVINCIBILITY_DURATION
 	current_health = max(current_health - amount, 0.0)
 	health_changed.emit(current_health, max_health)
+	queue_redraw()
+	print("Player HP: ", current_health, "/", max_health)
+
 	if current_health <= 0.0:
+		_is_dead = true
 		died.emit()
+#		Rysuje paski zdrowia
+func _draw() -> void:
+	var bar_size := Vector2(128, 30)
+	var bar_pos := Vector2(-64, -90)
+	var ratio: float = clampf(current_health / max_health, 0.0, 1.0)
+	var border_width: float = 10.0
+
+	# Ciemne tło (widać po spadku HP)
+	draw_rect(Rect2(bar_pos, bar_size), Color(0.0, 0.0, 0.0, 0.85))
+	# Zielone wypełnienie HP
+	draw_rect(Rect2(bar_pos, Vector2(bar_size.x * ratio, bar_size.y)), Color(0.2, 0.85, 0.3))
+	# Czarna obramówka (filled = false, width = grubość)
+	draw_rect(Rect2(bar_pos, bar_size), Color.BLACK, false, border_width)
 
 func heal(amount: float) -> void:
 	current_health = min(current_health + amount, max_health)

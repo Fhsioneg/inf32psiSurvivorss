@@ -1,6 +1,6 @@
 extends EnemyBase
 
-@export var attack_cooldown: float = 0.5  # jak często gryzie, gdy siedzi na graczu
+#@export var attack_cooldown: float = 0.5  # jak często gryzie, gdy siedzi na graczu
 
 @onready var hitbox: Hitbox = $Hitbox
 var _attack_timer: float = 0.0

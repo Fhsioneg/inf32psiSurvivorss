@@ -12,5 +12,12 @@ func _ready() -> void:
 	collision_mask = 16   # Hurtbox
 
 func _on_area_entered(area: Area2D) -> void:
-	if area is Hurtbox:
-		area.take_damage(damage, owner_node)
+	if not (area is Hurtbox):
+		return
+	if area.owner_node == null or area.owner_node == owner_node:
+		return
+	# Wróg nie bije innego wroga
+	if owner_node != null and owner_node.is_in_group("enemy") and area.owner_node.is_in_group("enemy"):
+		return
+
+	area.take_damage(damage, owner_node)
