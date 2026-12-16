@@ -15,7 +15,7 @@ radius = 5.0
 radius = 5.0
 
 [node name="Enemy" type="CharacterBody2D" unique_id=829946128 groups=["enemy"]]
-scale = Vector2(0.35, 0.35)
+scale = Vector2(0.025, 0.025)
 collision_layer = 4
 script = ExtResource("1_x4qoo")
 
@@ -24,23 +24,27 @@ texture = ExtResource("2_tfno1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=767628083]
 position = Vector2(0, -0.5)
+scale = Vector2(13.02, 13.02)
 shape = SubResource("CircleShape2D_tfno1")
 
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1406024349]
 path_desired_distance = 12.0
 target_desired_distance = 24.0
-radius = 5.0
+avoidance_enabled = true
+radius = 48.69
 max_speed = 80.0
 
 [node name="Hitbox" parent="." unique_id=1562588677 instance=ExtResource("3_bakb1")]
-scale = Vector2(0.9999998, 0.9999998)
+scale = Vector2(6.39, 6.39)
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Hitbox" unique_id=648187008]
+scale = Vector2(2.015, 2.015)
 shape = SubResource("CircleShape2D_riqys")
 
 [node name="Hurtbox" parent="." unique_id=678127539 instance=ExtResource("4_yk30n")]
-scale = Vector2(0.99999994, 0.99999994)
+scale = Vector2(6.465, 6.465)
 owner_path = NodePath("..")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Hurtbox" unique_id=118198084]
+scale = Vector2(1.99, 1.99)
 shape = SubResource("CircleShape2D_bhunq")
