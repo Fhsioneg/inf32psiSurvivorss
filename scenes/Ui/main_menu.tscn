@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://dd22xij5jagak"]
 
 [ext_resource type="Script" uid="uid://dnv4xktvkjspa" path="res://scenes/Ui/v_box_container.gd" id="1_k81t8"]
+[ext_resource type="Script" uid="uid://dbg78o1shnsb1" path="res://scenes/Ui/main_manu.gd" id="1_rodmt"]
 [ext_resource type="Script" uid="uid://fv2pquq247fv" path="res://play_button.gd" id="2_y4mj2"]
 [ext_resource type="Script" uid="uid://c0ced3k5dcxtl" path="res://scenes/Ui/qiut_button.gd" id="3_rodmt"]
+[ext_resource type="PackedScene" uid="uid://byqc2kk5p56mh" path="res://scenes/Ui/HUD.tscn" id="4_y4mj2"]
 
 [node name="UI" type="Node2D" unique_id=519124912]
 
@@ -13,23 +15,25 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_rodmt")
 
 [node name="ColorRect" type="ColorRect" parent="MainManu" unique_id=1930868332]
 layout_mode = 1
-offset_right = 443.0
-offset_bottom = 253.0
+offset_right = 1211.0
+offset_bottom = 689.0
 color = Color(0.2789908, 0.27899083, 0.27899083, 1)
 
 [node name="Label" type="Label" parent="MainManu" unique_id=1080236076]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+offset_right = 408.0
+offset_bottom = 104.0
 text = "UnTitledVampireSurvivalClone"
+horizontal_alignment = 3
 
 [node name="CenterContainer" type="CenterContainer" parent="MainManu" unique_id=1191399308]
 layout_mode = 1
-offset_right = 409.0
-offset_bottom = 226.0
+offset_right = 1160.0
+offset_bottom = 656.0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MainManu/CenterContainer" unique_id=1521613214]
 layout_mode = 2
@@ -44,3 +48,5 @@ script = ExtResource("2_y4mj2")
 layout_mode = 2
 text = "QuitGame"
 script = ExtResource("3_rodmt")
+
+[node name="CanvasLayer" parent="." unique_id=1749462152 instance=ExtResource("4_y4mj2")]

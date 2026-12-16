@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://qtft47aj8xex" path="res://resources/texture_placeholders/TestTile_walls.jpg" id="3_timdk"]
 [ext_resource type="PackedScene" uid="uid://cdl2uc4onn6vt" path="res://scenes/characters/Player.tscn" id="4_j0sv7"]
 [ext_resource type="PackedScene" uid="uid://dgvobbgwtj4r0" path="res://scenes/characters/Enemy.tscn" id="5_buy1m"]
+[ext_resource type="PackedScene" uid="uid://byqc2kk5p56mh" path="res://scenes/Ui/HUD.tscn" id="6_buy1m"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w20ko"]
 texture = ExtResource("1_86d4f")
@@ -48,3 +49,5 @@ scale = Vector2(0.105, 0.105)
 
 [node name="Enemy" parent="." unique_id=829946128 instance=ExtResource("5_buy1m")]
 scale = Vector2(0.105, 0.105)
+
+[node name="HUD" parent="." unique_id=1749462152 instance=ExtResource("6_buy1m")]
