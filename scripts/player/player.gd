@@ -59,7 +59,3 @@ func add_xp(amount: int) -> void:
 		
 		
 #test hp i xp
-func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_accept"):
-		add_xp(3)
-		take_damage(3)
