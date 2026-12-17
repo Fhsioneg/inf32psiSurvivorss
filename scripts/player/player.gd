@@ -25,7 +25,7 @@ func _ready() -> void:
 	current_health = max_health
 	add_to_group("player")
 	health_changed.emit(current_health, max_health)
-
+	
 func _physics_process(_delta: float) -> void:
 	if invincible_time > 0.0:
 		invincible_time -= _delta
@@ -55,3 +55,7 @@ func add_xp(amount: int) -> void:
 		level += 1
 		xp_to_next_level = int(xp_to_next_level * 1.4)
 		level_up.emit(level)
+		
+		
+		
+#test hp i xp

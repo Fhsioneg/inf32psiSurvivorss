@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://byqc2kk5p56mh"]
+
+[ext_resource type="Script" uid="uid://cwbs5f6c86fv4" path="res://scenes/Ui/hp_bar.gd" id="1_xybpe"]
+[ext_resource type="Script" uid="uid://1urcvpaniiil" path="res://scenes/Ui/hud.gd" id="1_ya48g"]
+[ext_resource type="Script" uid="uid://d023hx0tdo61x" path="res://scenes/Ui/xp_bar.gd" id="3_kdkvr"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1749462152]
+layer = 99
+script = ExtResource("1_ya48g")
+
+[node name="HpBar" type="ProgressBar" parent="." unique_id=1590709520]
+offset_left = 808.0
+offset_top = 584.0
+offset_right = 1058.0
+offset_bottom = 611.0
+value = 100.0
+show_percentage = false
+script = ExtResource("1_xybpe")
+
+[node name="XpBar" type="ProgressBar" parent="." unique_id=53939062]
+offset_left = 112.0
+offset_top = 576.0
+offset_right = 362.0
+offset_bottom = 603.0
+value = 100.0
+show_percentage = false
+script = ExtResource("3_kdkvr")
